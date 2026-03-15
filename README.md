@@ -1,23 +1,3 @@
----
-title: RAG Resume Analyzer
-emoji: "\U0001F4C4"
-colorFrom: blue
-colorTo: indigo
-sdk: streamlit
-sdk_version: 1.36.0
-app_file: app.py
-pinned: false
-license: mit
-short_description: AI-powered resume analyzer using RAG, ChromaDB, and Gemini
-tags:
-  - rag
-  - resume
-  - chromadb
-  - gemini
-  - streamlit
-  - nlp
----
-
 # RAG Resume Analyzer
 
 Upload a PDF resume and paste a job description. The app retrieves the most relevant 
